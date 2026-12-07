@@ -14,6 +14,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline", action="store_true", help="Use a fixed example, no API call")
     args = parser.parse_args()
+    print("System instruction:", SYSTEM_PROMPT)
+    print("User question:", QUESTION)
     try:
         answer, tokens = ask(SYSTEM_PROMPT, QUESTION, offline=args.offline)
     except RuntimeError as exc:

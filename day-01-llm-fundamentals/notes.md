@@ -1,21 +1,38 @@
-# Day 1 evidence log
+# Day 1 results
 
-| Measurement | Baseline | Candidate | Candidate technical ticket |
-| --- | --- | --- | --- |
-| Model ID | | | |
-| Temperature / top_p | | | |
-| Completion cap | | | |
-| Live or offline | | | |
-| Schema valid? | | | |
-| Category correct? | | | |
-| Prompt tokens | | | |
-| Completion tokens | | | |
-| Total tokens | | | |
-| Elapsed seconds | | | |
-| Finish reason | | | |
+For each run, copy the values printed in the terminal. If you could only use offline mode, write "offline; live pending" and N/A for real token counts and latency. Replace each blank with your result.
 
-What changed and why?
+## Baseline
+- Live or offline:
+- Schema valid:
+- Correct category:
+- prompt_tokens:
+- completion_tokens:
+- total_tokens:
+- Elapsed seconds:
 
-What can you conclude from this experiment? What can you not conclude?
+## Candidate (billing)
+- Live or offline:
+- Schema valid:
+- Correct category:
+- prompt_tokens:
+- completion_tokens:
+- total_tokens:
+- Elapsed seconds:
 
-What would you test before deploying this?
+## Candidate (technical)
+- Live or offline:
+- Schema valid:
+- Correct category:
+- prompt_tokens:
+- completion_tokens:
+- total_tokens:
+- Elapsed seconds:
+
+## Explain your work
+
+Complete these sentences:
+- I changed the system prompt because ...
+- I enabled JSON mode because ...
+- Valid JSON alone is not enough because ...
+- Two example tickets do not prove ...

@@ -15,7 +15,7 @@ TICKETS = {
     "technical": "The login page returns an error whenever I sign in.",
 }
 
-# EDIT THESE FIVE SETTINGS. Start by making the instructions explicit.
+# EDIT ONLY THE FIVE LINES BELOW. Copy the exact block from the Day 1 guide.
 CANDIDATE_SYSTEM = "Help the customer support team."
 CANDIDATE_TEMPERATURE = 1.0
 CANDIDATE_TOP_P = 1.0

@@ -7,7 +7,7 @@ A practical, beginner-friendly challenge focused on building LLM applications. N
 [Day 0 setup guide and video outline](https://docs.google.com/document/d/1L-jETA5a0FPx8O8WgaMAhJFy2TqfCL-Xi21QEWgEEGI/edit)
 
 1. Create a free GitHub account and install [Git](https://git-scm.com/downloads), [Cursor](https://cursor.com/download), and [uv](https://docs.astral.sh/uv/getting-started/installation/).
-2. Fork this repository using the Fork button. On your fork, click Code, select HTTPS, and copy the clone URL. In Cursor, open the command palette (Ctrl+Shift+P or Cmd+Shift+P), select Git: Clone, paste the URL, and open the cloned folder.
+2. Open Cursor. Press Ctrl+Shift+P (Windows/Linux) or Cmd+Shift+P (Mac). Type Git: Clone, select it, paste `https://github.com/singhm13/21-days-ai-engineering.git`, and press Enter. Select Documents as the parent folder, then click Open when asked. No fork, GitHub login in Cursor, or commit is required for the course.
 3. Open Terminal > New Terminal and run:
 
 ```bash
@@ -23,7 +23,7 @@ uv run python day-00-setup/setup_check.py
 uv run python day-00-setup/hello_llm.py
 ```
 
-5. Complete the [Day 0 challenge](day-00-setup/challenge.md). Use --offline when the provider is unavailable; the fixture is fixed and cannot verify prompt changes.
+5. Complete the [Day 0 challenge](day-00-setup/challenge.md). The guide provides exact text to copy, where to paste it, and what to expect. Use --offline when the provider is unavailable; the program prints the request but returns a fixed fixture, not a real model response.
 
 ## Roadmap
 
@@ -52,7 +52,7 @@ uv run python day-00-setup/hello_llm.py
 | 20 | Agentic system design |
 | 21 | Multi-agent system design |
 
-Days 0 and 1 are available. Future exercises will be added as the series progresses. If you forked earlier, use Sync fork on GitHub, then Git: Pull in Cursor with your changes saved or committed first.
+Days 0 and 1 are available. Future exercises will be added as the series progresses. Before a new lesson, save your files, open the course folder in Cursor, and run `git pull --ff-only` in its terminal. If you previously forked, click Sync fork on GitHub first. If Git reports a conflict or local changes would be overwritten, do not discard your work; clone the public repository into a new parent folder and set up .env again using Day 0.
 
 ## Daily routine
 
