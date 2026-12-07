@@ -1,0 +1,74 @@
+# 21 Days of AI Engineer Interview Prep
+
+A practical, beginner-friendly challenge focused on building LLM applications. No traditional machine learning or deep learning required. Each day includes a 15-minute lesson and 45 minutes of independent practice. Beginners are welcome; technical interview readiness still requires programming practice.
+
+## Start here: Day 0
+
+[Day 0 setup guide and video outline](https://docs.google.com/document/d/1L-jETA5a0FPx8O8WgaMAhJFy2TqfCL-Xi21QEWgEEGI/edit)
+
+1. Create a free GitHub account and install [Git](https://git-scm.com/downloads), [Cursor](https://cursor.com/download), and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+2. Fork this repository using the Fork button. On your fork, click Code, select HTTPS, and copy the clone URL. In Cursor, open the command palette (Ctrl+Shift+P or Cmd+Shift+P), select Git: Clone, paste the URL, and open the cloned folder.
+3. Open Terminal > New Terminal and run:
+
+```bash
+uv python install 3.12
+uv sync --python 3.12
+uv run python day-00-setup/setup_check.py --offline
+```
+
+4. Create a free [Groq API key](https://console.groq.com/keys). Copy .env.example to .env in the project root, fill in GROQ_API_KEY, save, and close the file. Check [supported models](https://console.groq.com/docs/models) if the default model is unavailable.
+
+```bash
+uv run python day-00-setup/setup_check.py
+uv run python day-00-setup/hello_llm.py
+```
+
+5. Complete the [Day 0 challenge](day-00-setup/challenge.md). Use --offline when the provider is unavailable; the fixture is fixed and cannot verify prompt changes.
+
+## Roadmap
+
+| Day | Topic |
+| --- | --- |
+| 0 | Environment setup and AI-assisted coding |
+| 1 | LLM fundamentals |
+| 2 | RAG fundamentals |
+| 3 | Retrieval strategies |
+| 4 | Advanced RAG |
+| 5 | Agent fundamentals |
+| 6 | Tool calling |
+| 7 | Agentic design patterns |
+| 8 | Agent orchestration |
+| 9 | Multi-agent systems |
+| 10 | Agent reliability |
+| 11 | Model Context Protocol (MCP) |
+| 12 | Memory |
+| 13 | LLM evaluations |
+| 14 | RAG evaluations |
+| 15 | Agent evaluations |
+| 16 | Security |
+| 17 | Optimization |
+| 18 | Production readiness |
+| 19 | RAG system design |
+| 20 | Agentic system design |
+| 21 | Multi-agent system design |
+
+Day 0 is the initial release. Future exercises will be added to this repository as the series progresses.
+
+## Daily routine
+
+15 minutes watching, 5 minutes active recall, 25 minutes solving the challenge, 10 minutes answering interview questions aloud, and 5 minutes checking your work. Day 0 uses the 45-minute practice block for setup and a shorter challenge. Allow extra time if necessary.
+
+Use AI as a tutor rather than a substitute for learning. See [AGENTS.md](AGENTS.md).
+
+## Troubleshooting and safety
+
+- uv not found: reopen your terminal after installing.
+- File not found: open the repository root.
+- HTTP 401: check your API key privately. HTTP 400/404: check the model ID. HTTP 429: wait for the free-tier quota to reset or use offline mode.
+- Cursor quota exhausted: use any editor and a free AI chat with non-secret code snippets.
+- Never commit .env, .venv, caches, API keys or sensitive data. Revoke exposed keys immediately.
+- Day 0 has no third-party Python dependencies. If uv is unavailable, Python 3.11+ can run the scripts directly.
+
+Official resources: [Cursor pricing](https://cursor.com/pricing), [Groq rate limits](https://console.groq.com/docs/rate-limits), [Groq quickstart](https://console.groq.com/docs/quickstart).
+
+The course targets free tools and free API quotas. No paid upgrade is required for the starter exercises.
