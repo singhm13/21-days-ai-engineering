@@ -30,7 +30,7 @@ uv run python day-00-setup/hello_llm.py
 | Day | Topic |
 | --- | --- |
 | 0 | Environment setup and AI-assisted coding |
-| 1 | LLM fundamentals |
+| 1 | [LLM fundamentals](day-01-llm-fundamentals/README.md) |
 | 2 | RAG fundamentals |
 | 3 | Retrieval strategies |
 | 4 | Advanced RAG |
@@ -52,7 +52,7 @@ uv run python day-00-setup/hello_llm.py
 | 20 | Agentic system design |
 | 21 | Multi-agent system design |
 
-Day 0 is the initial release. Future exercises will be added to this repository as the series progresses.
+Days 0 and 1 are available. Future exercises will be added as the series progresses. If you forked earlier, use Sync fork on GitHub, then Git: Pull in Cursor with your changes saved or committed first.
 
 ## Daily routine
 
