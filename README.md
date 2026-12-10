@@ -31,9 +31,9 @@ uv run python day-00-setup/hello_llm.py
 | --- | --- |
 | 0 | Environment setup and AI-assisted coding |
 | 1 | [LLM fundamentals](day-01-llm-fundamentals/README.md) |
-| 2 | RAG fundamentals |
-| 3 | Retrieval strategies |
-| 4 | Advanced RAG |
+| 2 | [RAG fundamentals](day-02-rag-fundamentals/README.md) |
+| 3 | [Retrieval strategies](day-03-retrieval-strategies/README.md) |
+| 4 | [Advanced RAG](day-04-advanced-rag/README.md) |
 | 5 | Agent fundamentals |
 | 6 | Tool calling |
 | 7 | Agentic design patterns |
@@ -52,7 +52,7 @@ uv run python day-00-setup/hello_llm.py
 | 20 | Agentic system design |
 | 21 | Multi-agent system design |
 
-Days 0 and 1 are available. Future exercises will be added as the series progresses. Before a new lesson, save your files, open the course folder in Cursor, and run `git pull --ff-only` in its terminal. If you previously forked, click Sync fork on GitHub first. If Git reports a conflict or local changes would be overwritten, do not discard your work; clone the public repository into a new parent folder and set up .env again using Day 0.
+Days 0 through 4 are available. Future exercises will be added as the series progresses. Before a new lesson, save your files, open the course folder in Cursor, and run `git pull --ff-only` in its terminal. If you previously forked, click Sync fork on GitHub first. If Git reports a conflict or local changes would be overwritten, do not discard your work; clone the public repository into a new parent folder and set up .env again using Day 0.
 
 ## Daily routine
 

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "refund-current",
+    "topic": "refund",
+    "status": "current",
+    "text": "Northstar returns policy: unopened items can be returned within 30 days of delivery for a refund. Opened items are eligible only if defective."
+  },
+  {
+    "id": "refund-old",
+    "topic": "refund",
+    "status": "archived",
+    "text": "Archived Northstar returns policy: unopened items could be returned within 14 days. This policy is superseded."
+  },
+  {
+    "id": "shipping",
+    "topic": "shipping",
+    "status": "current",
+    "text": "Northstar shipping policy: standard domestic delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days."
+  },
+  {
+    "id": "error42",
+    "topic": "technical",
+    "status": "current",
+    "text": "Error ERR-42: the device cannot connect to Wi-Fi. Restart the router and reconnect the device to the network."
+  },
+  {
+    "id": "error24",
+    "topic": "technical",
+    "status": "current",
+    "text": "Error ERR-24: the device cannot pair with Bluetooth. Turn Bluetooth off and on, then try pairing again."
+  },
+  {
+    "id": "warranty",
+    "topic": "warranty",
+    "status": "current",
+    "text": "Northstar warranty: defects are covered for 12 months from purchase. Accidental damage is excluded."
+  },
+  {
+    "id": "payment",
+    "topic": "billing",
+    "status": "current",
+    "text": "Payment policy: Northstar accepts credit cards and debit cards. Duplicate charges should be reported to support."
+  },
+  {
+    "id": "account",
+    "topic": "account",
+    "status": "current",
+    "text": "Account policy: reset your password using the Forgot password link on the login page."
+  }
+]
